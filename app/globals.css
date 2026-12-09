@@ -375,6 +375,7 @@ main {
 }
 .js .in .w > span {
   transform: none;
+  padding-left: 0.1em;
 }
 .js [data-r] {
   opacity: 0;
